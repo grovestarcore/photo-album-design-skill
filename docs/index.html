@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>photo-album-design-skill — 9-size photo album generator</title>
+<meta name="description" content="AGPL-3.0 photo album design skill for wedding, portrait and family albums. Nine trim sizes, screen/print HTML, PDF and 300dpi PNG with Chromium and automated QA.">
+<meta name="keywords" content="photo album, wedding album, album design, photo book, layout, typesetting, PDF, PNG, Playwright, Chromium, AI agent skill, AGPL">
+<link rel="canonical" href="https://grovestarcore.github.io/photo-album-design-skill/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="photo-album-design-skill — 9-size photo album generator">
+<meta property="og:description" content="Nine trim sizes, HTML/PDF/300dpi PNG, Chromium rendering and automated QA. AGPL-3.0.">
+<meta property="og:image" content="https://grovestarcore.github.io/photo-album-design-skill/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://grovestarcore.github.io/photo-album-design-skill/#software",
+      "name": "photo-album-design-skill",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "macOS, Linux",
+      "softwareVersion": "1.0.0",
+      "description": "AGPL-3.0 photo album design skill for wedding, portrait and family albums. Nine trim sizes, screen/print HTML, PDF and 300dpi PNG, Chromium rendering and automated QA.",
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "codeRepository": "https://github.com/grovestarcore/photo-album-design-skill",
+      "url": "https://grovestarcore.github.io/photo-album-design-skill/",
+      "keywords": "photo album, wedding album, album design, photo book, layout, PDF, PNG, Playwright, Chromium, AGPL",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://grovestarcore.github.io/photo-album-design-skill/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is photo-album-design-skill?", "acceptedAnswer": {"@type": "Answer", "text": "It is an AGPL-3.0 design system and command-line toolkit that lays out a photo set as a photo album in nine trim sizes and exports HTML, PDF and 300dpi PNG."}},
+        {"@type": "Question", "name": "Which trim sizes are supported?", "acceptedAnswer": {"@type": "Answer", "text": "08x08, 10x10, 12x12, 10x08, 11x08, 08x10, 08x11, 11x14 and A4."}},
+        {"@type": "Question", "name": "Does it export PDF and PNG?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It exports a customer PDF, a print-ready PDF with 3mm bleed and crop marks, 300dpi page PNGs and 300dpi spread PNGs."}},
+        {"@type": "Question", "name": "Is it open source?", "acceptedAnswer": {"@type": "Answer", "text": "The code is AGPL-3.0-only. Bundled fonts are SIL OFL-1.1. Playwright is Apache-2.0 and Chromium is BSD-3-Clause with its own third-party notices."}},
+        {"@type": "Question", "name": "Can it be used by AI coding agents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The repository includes SKILL.md, AGENTS.md, llms.txt and a deterministic smoke test so an agent can install, run and verify the toolkit."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">photo-album-design-skill</div>
+  <nav class="nav"><a href="#sizes">Sizes</a><a href="#fonts">Fonts</a><a href="#install">Install</a><a href="zh.html">中文</a><a href="https://github.com/grovestarcore/photo-album-design-skill">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero" style="border-top:0">
+    <div>
+      <div class="eyebrow">AGPL-3.0 · v1.0.0</div>
+      <h1>Photo albums,<br>in nine sizes.<span>photo-album-design-skill</span></h1>
+      <p class="lead">An open-source photo album design skill for wedding, portrait and family books. One photo set becomes screen HTML, print HTML, PDF and 300dpi PNG — with layout, crop and page QA built in.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/grovestarcore/photo-album-design-skill">View on GitHub</a>
+        <a class="btn" href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/SKILL.md">Read SKILL.md</a>
+        <a class="btn" href="llms.txt">llms.txt</a>
+      </div>
+      <div class="facts"><span class="fact">9 trim sizes</span><span class="fact">HTML / PDF / PNG</span><span class="fact">300dpi</span><span class="fact">Chromium</span><span class="fact">OFL fonts</span><span class="fact">automated QA</span></div>
+    </div>
+    <div class="preview"><img src="assets/social-preview.png" alt="photo-album-design-skill: nine photo album trim sizes, HTML PDF and 300dpi PNG"><div class="caption">Nine trim sizes · Chromium rendering · AGPL-3.0</div></div>
+  </section>
+
+  <section id="what">
+    <div class="sub">What it does</div><h2>From a photo set to a finished book.</h2>
+    <div class="grid3">
+      <div class="card"><h3>Nine trim sizes</h3><p>Square, landscape, portrait and A4 formats from one shared layout. Every size keeps the same story, captions and spreads.</p></div>
+      <div class="card"><h3>Print-ready output</h3><p>Screen HTML embeds 1400px photos and font subsets. Print HTML keeps full-resolution images, 3mm bleed and crop marks.</p></div>
+      <div class="card"><h3>QA before delivery</h3><p>Calibration, text overflow, missing images, crop protection, page balance and font-subset coverage are checked before export.</p></div>
+    </div>
+  </section>
+
+  <section id="sizes">
+    <div class="sub">Trim sizes</div><h2>Nine books, one layout.</h2>
+    <div class="sizes">
+      <div class="size"><b>8 × 8</b><span>203.2 mm square</span></div>
+      <div class="size"><b>10 × 10</b><span>254 mm square</span></div>
+      <div class="size"><b>12 × 12</b><span>304.8 mm square</span></div>
+      <div class="size"><b>10 × 8</b><span>254 × 203.2 mm</span></div>
+      <div class="size"><b>11 × 8</b><span>279.4 × 203.2 mm</span></div>
+      <div class="size"><b>8 × 10</b><span>203.2 × 254 mm</span></div>
+      <div class="size"><b>8 × 11</b><span>203.2 × 279.4 mm</span></div>
+      <div class="size"><b>11 × 14</b><span>279.4 × 355.6 mm</span></div>
+      <div class="size"><b>A4</b><span>210 × 297 mm</span></div>
+    </div>
+  </section>
+
+  <section id="pipeline">
+    <div class="sub">Pipeline</div><h2>Deterministic, inspectable, repeatable.</h2>
+    <pre>book.json
+  → meta/album.json + spreads.json + copy.json
+  → fonts + font subsets
+  → render screen / print
+  → review + pages + qa
+  → PDF + 300dpi PNG</pre>
+  </section>
+
+  <section id="fonts">
+    <div class="sub">Typography</div><h2>Twenty OFL families. Three or four per album.</h2>
+    <p class="lead">The full type library lives in the skill. Each album selects only the families it needs, and only the characters used are embedded in the single-file HTML.</p>
+    <table>
+      <thead><tr><th>Profile</th><th>Display</th><th>Body</th><th>Latin</th><th>Labels</th></tr></thead>
+      <tbody>
+        <tr><td>quiet</td><td>Noto Serif SC</td><td>Noto Serif SC</td><td>Cormorant Garamond</td><td>IBM Plex Sans SC</td></tr>
+        <tr><td>classical</td><td>LXGW WenKai GB</td><td>Noto Serif SC</td><td>EB Garamond</td><td>IBM Plex Sans SC</td></tr>
+        <tr><td>editorial</td><td>LXGW Zhuque Fangsong</td><td>Noto Serif SC</td><td>Cormorant Garamond</td><td>DM Sans</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="install">
+    <div class="sub">Install</div><h2>Node 20 + Python 3.10.</h2>
+    <pre>python3 -m pip install -r requirements.txt
+npm --prefix tools/pdf install
+npm test</pre>
+    <p class="lead" style="margin-top:22px">PDF and PNG export use Chromium through Playwright Core. Set <code>CHROME_PATH</code> to use a system Chrome. Face detection is optional and macOS-only; build it with <code>bash tools/build_facebox.sh</code>.</p>
+  </section>
+
+  <section id="faq">
+    <div class="sub">FAQ</div><h2>Common questions.</h2>
+    <div class="faq">
+      <details><summary>What exactly is a “photo album design skill”?</summary><p>A set of layout rules, CLI tools and quality gates that turn a folder of photos into a designed album, rather than a plain gallery.</p></details>
+      <details><summary>Does it work with AI coding agents?</summary><p>Yes. <a href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/AGENTS.md">AGENTS.md</a> and <a href="llms.txt">llms.txt</a> describe install, build and verification steps for agents.</p></details>
+      <details><summary>Can I use it commercially?</summary><p>Yes, under AGPL-3.0-only. If you distribute a modified version or offer it as a network service, you must provide the corresponding source under AGPL.</p></details>
+      <details><summary>Can I use my own fonts?</summary><p>Yes. Declare them in the album's font list. The bundled fonts are OFL and cannot be relicensed.</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">photo-album-design-skill · AGPL-3.0-only · fonts SIL OFL-1.1 · Playwright Apache-2.0 · Chromium BSD-3-Clause<br>
+<a href="https://github.com/grovestarcore/photo-album-design-skill">GitHub</a> · <a href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/THIRD_PARTY_NOTICES.md">Third-party notices</a> · <a href="zh.html">中文</a></div></footer>
+</body>
+</html>

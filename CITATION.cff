@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "photo-album-design-skill"
+abstract: >-
+  An AGPL-3.0 photo-album design skill for wedding, portrait and family
+  albums. Generates nine trim sizes as screen and print HTML, PDF and
+  300dpi PNG, with Chromium rendering and automated layout/QA checks.
+type: software
+authors:
+  - name: "grovestarcore"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: "AGPL-3.0-only"
+license-url: "https://www.gnu.org/licenses/agpl-3.0.html"
+repository-code: "https://github.com/grovestarcore/photo-album-design-skill"
+url: "https://grovestarcore.github.io/photo-album-design-skill/"
+keywords:
+  - photo album
+  - wedding album
+  - album design
+  - photo book
+  - layout
+  - PDF
+  - PNG
+  - Playwright
+  - Chromium
+  - AI agent skill

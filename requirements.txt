@@ -1,0 +1,5 @@
+# Python runtime for photo-album-design-skill
+# install: python3 -m pip install -r requirements.txt
+numpy>=1.26
+Pillow>=10.0
+fonttools>=4.40

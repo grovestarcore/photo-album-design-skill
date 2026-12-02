@@ -1,0 +1,13 @@
+{
+  "album_digest": "sha256:...",
+  "checked_pages": [],
+  "reference_check": {
+    "spreads": [],
+    "references": [],
+    "max_gap": 0,
+    "passed": false,
+    "date": ""
+  },
+  "reviewer": "",
+  "notes": ""
+}

@@ -1,0 +1,16 @@
+{
+  "items": [
+    { "id": "s01-mark", "spread": "s01", "photo": null, "role": "label", "text": "A PHOTO ALBUM", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s01-title", "spread": "s01", "photo": null, "role": "title", "text": "示例相册", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s01-names", "spread": "s01", "photo": null, "role": "subtitle", "text": "人物 A · 人物 B", "source": "user", "status": "confirmed", "editedByUser": false },
+    { "id": "s01-en", "spread": "s01", "photo": null, "role": "label", "text": "A SAMPLE ALBUM", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s02-caption", "spread": "s02", "photo": "photos/002.jpg", "role": "caption", "text": "示例图注，只写画面可见内容。", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s02-kicker", "spread": "s02", "photo": null, "role": "label", "text": "01 / 第一章", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s02-title", "spread": "s02", "photo": null, "role": "title", "text": "启程", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s02-body", "spread": "s02", "photo": null, "role": "body", "text": "示例正文，\n只写画面可见内容。", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s03-caption", "spread": "s03", "photo": "photos/003.jpg", "role": "caption", "text": "示例细节图注。", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s03-kicker", "spread": "s03", "photo": null, "role": "label", "text": "02 / 收尾", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s03-title", "spread": "s03", "photo": null, "role": "title", "text": "归途", "source": "ai", "status": "confirmed", "editedByUser": false },
+    { "id": "s03-body", "spread": "s03", "photo": null, "role": "body", "text": "示例正文，\n把话收住。", "source": "ai", "status": "confirmed", "editedByUser": false }
+  ]
+}

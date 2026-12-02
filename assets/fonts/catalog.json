@@ -1,0 +1,355 @@
+{
+  "note": "20 bundled families. Each entry carries script, style, mood and roles so the picker can choose by style instead of a fixed triplet.",
+  "roles": [
+    "han",
+    "han-accent",
+    "latin",
+    "latin-display",
+    "label"
+  ],
+  "fonts": [
+    {
+      "family": "Noto Serif SC",
+      "file": "assets/fonts/NotoSerifSC-VF.ttf",
+      "script": "han",
+      "style": "serif",
+      "mood": [
+        "classic",
+        "elegant",
+        "quiet",
+        "formal"
+      ],
+      "weight": "200 900",
+      "roles": [
+        "han",
+        "display"
+      ],
+      "use": "中文衬线主力：书名、章节名、正文"
+    },
+    {
+      "family": "Noto Sans SC",
+      "file": "assets/fonts/NotoSansSC-Regular.ttf",
+      "script": "han",
+      "style": "sans",
+      "mood": [
+        "modern",
+        "clean",
+        "neutral",
+        "playful",
+        "friendly"
+      ],
+      "weight": "100 900",
+      "roles": [
+        "han",
+        "display"
+      ],
+      "use": "中文无衬线：现代、干净、日常题材"
+    },
+    {
+      "family": "Chiron Hei HK",
+      "file": "assets/fonts/ChironHeiHK-VF.ttf",
+      "script": "han",
+      "style": "sans",
+      "mood": [
+        "modern",
+        "editorial",
+        "bold",
+        "urban",
+        "bold-display"
+      ],
+      "weight": "200 900",
+      "roles": [
+        "han",
+        "display"
+      ],
+      "use": "港式黑体，杂志标题、毕业/时装题材"
+    },
+    {
+      "family": "LXGW WenKai GB",
+      "file": "assets/fonts/LXGWWenKaiGB-Regular.ttf",
+      "script": "han",
+      "style": "kai",
+      "mood": [
+        "warm",
+        "gentle",
+        "handwritten",
+        "intimate"
+      ],
+      "weight": "400",
+      "roles": [
+        "han",
+        "body"
+      ],
+      "use": "楷体：书信感、成长记录、温柔叙述"
+    },
+    {
+      "family": "LXGW WenKai TC",
+      "file": "assets/fonts/LXGWWenKaiTC-Regular.ttf",
+      "script": "han-tc",
+      "style": "kai",
+      "mood": [
+        "warm",
+        "gentle",
+        "handwritten"
+      ],
+      "weight": "400",
+      "roles": [
+        "han",
+        "body"
+      ],
+      "use": "繁体楷体，港台题材"
+    },
+    {
+      "family": "LXGW Zhuque Fangsong",
+      "file": "assets/fonts/LXGWZhuqueFangsong-Regular.ttf",
+      "script": "han",
+      "style": "fangsong",
+      "mood": [
+        "classic",
+        "chinese",
+        "literary",
+        "quiet"
+      ],
+      "weight": "400",
+      "roles": [
+        "han",
+        "body"
+      ],
+      "use": "仿宋：中式雅致、纪念/家书题材"
+    },
+    {
+      "family": "Ma Shan Zheng",
+      "file": "assets/fonts/MaShanZheng-Regular.ttf",
+      "script": "han",
+      "style": "handwriting",
+      "mood": [
+        "chinese",
+        "traditional",
+        "ceremonial"
+      ],
+      "weight": "400",
+      "roles": [
+        "han-accent"
+      ],
+      "use": "毛笔手写：只做单字、题字、封面落款"
+    },
+    {
+      "family": "Zhi Mang Xing",
+      "file": "assets/fonts/ZhiMangXing-Regular.ttf",
+      "script": "han",
+      "style": "handwriting",
+      "mood": [
+        "chinese",
+        "literary",
+        "romantic"
+      ],
+      "weight": "400",
+      "roles": [
+        "han-accent"
+      ],
+      "use": "行书：落款、引文题头"
+    },
+    {
+      "family": "Long Cang",
+      "file": "assets/fonts/LongCang-Regular.ttf",
+      "script": "han",
+      "style": "handwriting",
+      "mood": [
+        "chinese",
+        "expressive",
+        "artistic"
+      ],
+      "weight": "400",
+      "roles": [
+        "han-accent"
+      ],
+      "use": "草书：少量点缀，不做正文"
+    },
+    {
+      "family": "Cormorant Garamond",
+      "file": "assets/fonts/CormorantGaramond-VF.ttf",
+      "script": "latin",
+      "style": "serif",
+      "mood": [
+        "elegant",
+        "classic",
+        "romantic",
+        "quiet"
+      ],
+      "weight": "300 700",
+      "roles": [
+        "latin",
+        "latin-display"
+      ],
+      "use": "英文衬线：优雅婚礼、年份"
+    },
+    {
+      "family": "EB Garamond",
+      "file": "assets/fonts/EBGaramond-VF.ttf",
+      "script": "latin",
+      "style": "serif",
+      "mood": [
+        "classic",
+        "bookish",
+        "literary",
+        "timeless"
+      ],
+      "weight": "400 800",
+      "roles": [
+        "latin",
+        "latin-display"
+      ],
+      "use": "英文衬线：书卷气、纪念题材"
+    },
+    {
+      "family": "Playfair Display",
+      "file": "assets/fonts/PlayfairDisplay-VF.ttf",
+      "script": "latin",
+      "style": "display-serif",
+      "mood": [
+        "fashion",
+        "editorial",
+        "high-contrast",
+        "elegant"
+      ],
+      "weight": "400 900",
+      "roles": [
+        "latin-display"
+      ],
+      "use": "英文大标题：时装、肖像"
+    },
+    {
+      "family": "Libre Baskerville",
+      "file": "assets/fonts/LibreBaskerville-VF.ttf",
+      "script": "latin",
+      "style": "serif",
+      "mood": [
+        "bookish",
+        "classic",
+        "steady"
+      ],
+      "weight": "400 700",
+      "roles": [
+        "latin"
+      ],
+      "use": "英文正文，可读性优先"
+    },
+    {
+      "family": "Bodoni Moda",
+      "file": "assets/fonts/BodoniModa-VF.ttf",
+      "script": "latin",
+      "style": "display-serif",
+      "mood": [
+        "fashion",
+        "editorial",
+        "luxury"
+      ],
+      "weight": "400 900",
+      "roles": [
+        "latin-display"
+      ],
+      "use": "高对比标题：时装、封面"
+    },
+    {
+      "family": "DM Sans",
+      "file": "assets/fonts/DMSans-VF.ttf",
+      "script": "latin",
+      "style": "sans",
+      "mood": [
+        "modern",
+        "clean",
+        "neutral",
+        "warm"
+      ],
+      "weight": "100 1000",
+      "roles": [
+        "label",
+        "latin"
+      ],
+      "use": "英文小字、标签、页码"
+    },
+    {
+      "family": "Lora",
+      "file": "assets/fonts/Lora-VF.ttf",
+      "script": "latin",
+      "style": "serif",
+      "mood": [
+        "warm",
+        "readable",
+        "gentle"
+      ],
+      "weight": "400 700",
+      "roles": [
+        "latin"
+      ],
+      "use": "英文正文备选，偏暖"
+    },
+    {
+      "family": "Montserrat",
+      "file": "assets/fonts/Montserrat-VF.ttf",
+      "script": "latin",
+      "style": "sans",
+      "mood": [
+        "modern",
+        "geometric",
+        "bold"
+      ],
+      "weight": "100 900",
+      "roles": [
+        "label",
+        "latin-display"
+      ],
+      "use": "英文大写标签、毕业/活动题材"
+    },
+    {
+      "family": "Nunito",
+      "file": "assets/fonts/Nunito-VF.ttf",
+      "script": "latin",
+      "style": "sans",
+      "mood": [
+        "playful",
+        "round",
+        "friendly"
+      ],
+      "weight": "200 1000",
+      "roles": [
+        "label",
+        "latin"
+      ],
+      "use": "圆润无衬线：宠物、儿童"
+    },
+    {
+      "family": "Great Vibes",
+      "file": "assets/fonts/GreatVibes-Regular.ttf",
+      "script": "latin",
+      "style": "script",
+      "mood": [
+        "romantic",
+        "decorative"
+      ],
+      "weight": "400",
+      "roles": [
+        "latin-accent"
+      ],
+      "use": "英文花体：只做签名式短句"
+    },
+    {
+      "family": "IBM Plex Sans SC",
+      "file": "assets/fonts/IBMPlexSansSC-Regular.ttf",
+      "script": "han+latin",
+      "style": "sans",
+      "mood": [
+        "classic",
+        "literary",
+        "quiet",
+        "neutral",
+        "technical"
+      ],
+      "weight": "400",
+      "roles": [
+        "label"
+      ],
+      "use": "中英混排小字、页码、书眉"
+    }
+  ]
+}

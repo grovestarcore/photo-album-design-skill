@@ -1,0 +1,42 @@
+{
+  "name": "photo-album-design-skill",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "description": "AGPL-3.0 photo-album design skill: 9 trim sizes, wedding/portrait layouts, HTML/PDF/300dpi PNG, Chromium rendering and automated QA.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "bash tests/smoke.sh"
+  },
+  "author": "grovestarcore",
+  "keywords": [
+    "photo-album",
+    "wedding-album",
+    "album-design",
+    "photo-book",
+    "layout",
+    "typesetting",
+    "print",
+    "pdf",
+    "png",
+    "playwright",
+    "chromium",
+    "python",
+    "nodejs",
+    "ai-agent",
+    "claude-skill",
+    "codex-skill",
+    "agpl",
+    "generative-design"
+  ],
+  "homepage": "https://github.com/grovestarcore/photo-album-design-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/grovestarcore/photo-album-design-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/grovestarcore/photo-album-design-skill/issues"
+  }
+}

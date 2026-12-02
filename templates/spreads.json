@@ -1,0 +1,51 @@
+{
+  "spreads": [
+    {
+      "id": "s01",
+      "role": "cover",
+      "chapter": "",
+      "mode": "elements",
+      "elements": [
+        { "type": "panel", "page": 0, "x": 0, "y": 0, "w": 1, "h": 1, "color": "paper" },
+        { "type": "text", "id": "s01-mark", "page": 0, "x": 0.38, "y": 0.455, "w": 0.24, "h": 0.03, "style": "label", "align": "center", "tracking": 0.30 },
+        { "type": "photo", "page": 1, "x": 0, "y": 0, "w": 1, "h": 1, "src": "photos/sources/001.jpg", "fit": "cover", "focus": [0.5, 0.45] },
+        { "type": "scrim", "page": 1, "x": 0, "y": 0, "w": 0.46, "h": 1, "direction": "right", "color": "ink", "strength": 0.55 },
+        { "type": "panel", "page": 1, "x": 0, "y": 0.88, "w": 1, "h": 0.12, "color": "paper" },
+        { "type": "text", "id": "s01-title", "page": 1, "x": 0.055, "y": 0.09, "w": 0.14, "h": 0.52, "style": "display", "size": 40, "color": "paper", "tracking": 0.18, "vertical": true, "shadow": true },
+        { "type": "text", "id": "s01-names", "page": 1, "x": 0.06, "y": 0.915, "w": 0.40, "h": 0.04, "style": "subtitle", "color": "ink", "size": 10.5, "tracking": 0.18 },
+        { "type": "text", "id": "s01-en", "page": 1, "x": 0.54, "y": 0.918, "w": 0.40, "h": 0.03, "style": "label", "color": "muted", "align": "right" }
+      ]
+    },
+    {
+      "id": "s02",
+      "role": "beat",
+      "chapter": "第一章",
+      "mode": "elements",
+      "elements": [
+        { "type": "photo", "page": 1, "x": 0, "y": 0, "w": 1, "h": 1, "src": "photos/sources/002.jpg", "fit": "cover", "focus": [0.5, 0.42] },
+        { "type": "scrim", "page": 1, "x": 0, "y": 0.72, "w": 1, "h": 0.28, "direction": "up", "color": "ink", "strength": 0.62 },
+        { "type": "text", "id": "s02-caption", "page": 1, "x": 0.06, "y": 0.855, "w": 0.55, "h": 0.05, "style": "caption", "color": "paper", "size": 9, "shadow": true },
+        { "type": "text", "id": "s02-kicker", "page": 0, "x": 0.10, "y": 0.10, "w": 0.30, "h": 0.03, "style": "label" },
+        { "type": "text", "id": "s02-title", "page": 0, "x": 0.10, "y": 0.18, "w": 0.14, "h": 0.28, "style": "title", "size": 30, "vertical": true },
+        { "type": "rule", "page": 0, "x": 0.10, "y": 0.54, "w": 0.30, "h": 0.001, "color": "line" },
+        { "type": "text", "id": "s02-body", "page": 0, "x": 0.10, "y": 0.58, "w": 0.42, "h": 0.20, "style": "body" },
+        { "type": "text", "text": "03", "page": 0, "x": 0.06, "y": 0.935, "w": 0.04, "h": 0.02, "style": "folio" }
+      ]
+    },
+    {
+      "id": "s03",
+      "role": "closing",
+      "chapter": "第一章",
+      "mode": "elements",
+      "elements": [
+        { "type": "panel", "page": 0, "x": 0, "y": 0, "w": 1, "h": 1, "color": "paper" },
+        { "type": "photo", "page": 0, "x": 0.12, "y": 0.12, "w": 0.44, "h": 0.587, "src": "photos/sources/003.jpg", "fit": "cover", "focus": [0.5, 0.5] },
+        { "type": "text", "id": "s03-caption", "page": 0, "x": 0.12, "y": 0.73, "w": 0.44, "h": 0.04, "style": "caption" },
+        { "type": "text", "id": "s03-kicker", "page": 1, "x": 0.12, "y": 0.12, "w": 0.30, "h": 0.03, "style": "label" },
+        { "type": "text", "id": "s03-title", "page": 1, "x": 0.12, "y": 0.18, "w": 0.44, "h": 0.10, "style": "title", "size": 24 },
+        { "type": "text", "id": "s03-body", "page": 1, "x": 0.12, "y": 0.34, "w": 0.34, "h": 0.14, "style": "body" },
+        { "type": "text", "text": "05", "page": 1, "x": 0.90, "y": 0.935, "w": 0.04, "h": 0.02, "style": "folio", "align": "right" }
+      ]
+    }
+  ]
+}

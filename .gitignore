@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node
+node_modules/
+
+# local build caches (regenerated)
+tools/.swiftcache/
+tools/pdf/node_modules/
+*.log
+# generated font subsets (per album/run)
+assets/fonts-subset/
+# local macOS helper binary (build with tools/build_facebox.sh)
+tools/facebox

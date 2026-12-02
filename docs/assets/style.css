@@ -1,0 +1,52 @@
+:root{
+  --paper:#F6F1E7; --ink:#1F1C18; --muted:#6D6458; --line:#CBBFA9;
+  --accent:#9A3B2E; --deep:#1E2A2B; --card:#FBF7EE;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Serif SC","Songti SC",Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.top{border-bottom:1px solid var(--line);background:rgba(246,241,231,.92);position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:20px}
+.brand{font:400 12px/1 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.nav{display:flex;gap:22px;font:400 11px/1 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.12em;color:var(--muted)}
+.hero{padding:90px 0 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.eyebrow{font:400 9px/1.4 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
+h1{font-weight:300;font-size:54px;line-height:1.12;letter-spacing:.04em;margin:18px 0 22px}
+h1 span{display:block;font-size:24px;letter-spacing:.18em;color:var(--muted);margin-top:16px}
+.lead{font-size:15px;line-height:2;color:var(--muted);max-width:620px;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;border:1px solid var(--ink);padding:12px 18px;
+  font:400 10px/1 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.18em;color:var(--ink)}
+.btn.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn:hover{text-decoration:none;opacity:.82}
+.preview{background:var(--card);border:1px solid var(--line);padding:18px}
+.preview img{width:100%;display:block}
+.preview .caption{font:400 9px/1.7 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.1em;color:var(--muted);margin-top:12px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;font-weight:300;letter-spacing:.08em;margin:0 0 10px}
+.sub{font:400 9px/1.5 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;margin-bottom:30px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);padding:24px}
+.card h3{font-size:19px;font-weight:400;letter-spacing:.06em;margin:0 0 10px}
+.card p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.fact{border:1px solid var(--line);padding:7px 10px;font:400 9px/1 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.12em;color:var(--muted)}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.size{border:1px solid var(--line);background:var(--card);padding:18px 16px;display:flex;justify-content:space-between;align-items:baseline}
+.size b{font-size:22px;font-weight:400;letter-spacing:.06em}
+.size span{font:400 9px/1.4 "IBM Plex Sans SC",system-ui,sans-serif;color:var(--muted)}
+pre{background:var(--deep);color:#EDE6D8;padding:22px 24px;overflow:auto;font:400 11px/1.8 "IBM Plex Mono",Menlo,monospace;margin:0}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font:400 9px/1.4 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.faq{display:grid;gap:0}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-size:15px;letter-spacing:.03em}
+.faq p{font-size:12px;line-height:1.9;color:var(--muted);margin:12px 0 0}
+footer{padding:34px 0 54px;color:var(--muted);font:400 10px/1.9 "IBM Plex Sans SC",system-ui,sans-serif;letter-spacing:.06em}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:36px;padding:56px 0 40px}h1{font-size:40px}.grid3,.sizes{grid-template-columns:1fr 1fr}.nav{gap:12px}}
+@media(max-width:560px){.wrap{padding:0 20px}.grid3,.sizes{grid-template-columns:1fr}h1{font-size:34px}}

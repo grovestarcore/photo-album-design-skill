@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grovestarcore.github.io/photo-album-design-skill/sitemap.xml

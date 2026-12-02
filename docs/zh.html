@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>photo-album-design-skill — 婚纱照 / 人像相册 9 开本排版工具</title>
+<meta name="description" content="AGPL-3.0 相册设计 skill：9 种开本、HTML/PDF/300dpi PNG、Chromium 渲染、逐页自动检查。适用于婚纱照、人像与家庭相册。">
+<meta name="keywords" content="婚纱照相册, 相册排版, 9 开本, 照片书, 相册设计, PDF, PNG, AI agent skill, AGPL">
+<link rel="canonical" href="https://grovestarcore.github.io/photo-album-design-skill/zh.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="photo-album-design-skill — 9 开本相册排版">
+<meta property="og:description" content="9 种开本、HTML/PDF/300dpi PNG、Chromium 渲染、逐页自动检查。AGPL-3.0。">
+<meta property="og:image" content="https://grovestarcore.github.io/photo-album-design-skill/assets/social-preview.png">
+<link rel="alternate" hreflang="en" href="https://grovestarcore.github.io/photo-album-design-skill/">
+<link rel="alternate" hreflang="zh-CN" href="https://grovestarcore.github.io/photo-album-design-skill/zh.html">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"SoftwareApplication","name":"photo-album-design-skill","applicationCategory":"DesignApplication","operatingSystem":"macOS, Linux","softwareVersion":"1.0.0","description":"AGPL-3.0 相册设计 skill：9 种开本、HTML/PDF/300dpi PNG、Chromium 渲染、逐页自动检查。","license":"https://www.gnu.org/licenses/agpl-3.0.html","codeRepository":"https://github.com/grovestarcore/photo-album-design-skill","url":"https://grovestarcore.github.io/photo-album-design-skill/zh.html","keywords":"婚纱照相册, 相册排版, 9 开本, 照片书, PDF, PNG, AI agent skill, AGPL"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"这个 skill 是做什么的？","acceptedAnswer":{"@type":"Answer","text":"把一组照片排成 9 种开本的相册，输出屏幕 HTML、印刷 HTML、PDF 和 300dpi PNG，并带自动检查。"}},
+  {"@type":"Question","name":"支持哪些开本？","acceptedAnswer":{"@type":"Answer","text":"08x08、10x10、12x12、10x08、11x08、08x10、08x11、11x14、A4。"}},
+  {"@type":"Question","name":"可以商用吗？","acceptedAnswer":{"@type":"Answer","text":"可以，代码是 AGPL-3.0-only。分发修改版或作为网络服务提供时，需要按 AGPL 提供对应源代码。"}}
+ ]}
+]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">photo-album-design-skill</div>
+  <nav class="nav"><a href="#sizes">开本</a><a href="#fonts">字体</a><a href="#install">安装</a><a href="index.html">EN</a><a href="https://github.com/grovestarcore/photo-album-design-skill">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero" style="border-top:0">
+    <div>
+      <div class="eyebrow">AGPL-3.0 · v1.0.0</div>
+      <h1>一本照片，<br>九种开本。<span>photo-album-design-skill</span></h1>
+      <p class="lead">婚纱照、人像、家庭相册的开源设计 skill。同一组照片，生成 9 种开本的屏幕 HTML、印刷 HTML、PDF 和 300dpi PNG，带版式、裁切和逐页检查。</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/grovestarcore/photo-album-design-skill">GitHub</a>
+        <a class="btn" href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/SKILL.md">SKILL.md</a>
+        <a class="btn" href="llms.txt">llms.txt</a>
+      </div>
+      <div class="facts"><span class="fact">9 种开本</span><span class="fact">HTML / PDF / PNG</span><span class="fact">300dpi</span><span class="fact">Chromium</span><span class="fact">OFL 字体</span><span class="fact">自动检查</span></div>
+    </div>
+    <div class="preview"><img src="assets/social-preview.png" alt="photo-album-design-skill：9 种相册开本，HTML/PDF/300dpi PNG"><div class="caption">9 种开本 · Chromium 渲染 · AGPL-3.0</div></div>
+  </section>
+
+  <section id="sizes"><div class="sub">开本</div><h2>九本书，一套版式。</h2>
+    <div class="sizes">
+      <div class="size"><b>8 × 8</b><span>203.2 mm 方</span></div>
+      <div class="size"><b>10 × 10</b><span>254 mm 方</span></div>
+      <div class="size"><b>12 × 12</b><span>304.8 mm 方</span></div>
+      <div class="size"><b>10 × 8</b><span>254 × 203.2 mm</span></div>
+      <div class="size"><b>11 × 8</b><span>279.4 × 203.2 mm</span></div>
+      <div class="size"><b>8 × 10</b><span>203.2 × 254 mm</span></div>
+      <div class="size"><b>8 × 11</b><span>203.2 × 279.4 mm</span></div>
+      <div class="size"><b>11 × 14</b><span>279.4 × 355.6 mm</span></div>
+      <div class="size"><b>A4</b><span>210 × 297 mm</span></div>
+    </div>
+  </section>
+
+  <section id="fonts"><div class="sub">字体</div><h2>20 套 OFL 字体，每本只选 3–4 套。</h2>
+    <p class="lead">完整字体库随 skill 分发；相册只链接选中的字体，单文件 HTML 只内嵌这本实际用到的字。字体子集在每本 build 目录生成，不进源码。</p>
+    <table><thead><tr><th>Profile</th><th>中文标题</th><th>中文正文</th><th>拉丁</th><th>标签</th></tr></thead><tbody>
+      <tr><td>quiet</td><td>Noto Serif SC</td><td>Noto Serif SC</td><td>Cormorant Garamond</td><td>IBM Plex Sans SC</td></tr>
+      <tr><td>classical</td><td>LXGW WenKai GB</td><td>Noto Serif SC</td><td>EB Garamond</td><td>IBM Plex Sans SC</td></tr>
+      <tr><td>editorial</td><td>LXGW Zhuque Fangsong</td><td>Noto Serif SC</td><td>Cormorant Garamond</td><td>DM Sans</td></tr>
+    </tbody></table>
+  </section>
+
+  <section id="install"><div class="sub">安装</div><h2>Node 20 + Python 3.10。</h2>
+    <pre>python3 -m pip install -r requirements.txt
+npm --prefix tools/pdf install
+npm test</pre>
+    <p class="lead" style="margin-top:22px">PDF/PNG 用 Chromium + Playwright Core。可用 <code>CHROME_PATH</code> 指定系统 Chrome。人脸检测仅 macOS，运行 <code>bash tools/build_facebox.sh</code> 本地编译。</p>
+  </section>
+
+  <section id="faq"><div class="sub">常见问题</div><h2>你可能会问。</h2>
+    <div class="faq">
+      <details><summary>这是模板还是排版工具？</summary><p>是设计规则 + CLI + 自动检查；不是固定模板。版式、章节、图注和开本都可以按相册重排。</p></details>
+      <details><summary>能直接给 AI agent 用吗？</summary><p>可以。仓库有 <a href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/AGENTS.md">AGENTS.md</a>、<a href="llms.txt">llms.txt</a> 和可重复的 smoke test。</p></details>
+      <details><summary>可以商用吗？</summary><p>可以，代码 AGPL-3.0-only；分发修改版或做网络服务时需提供对应源代码。</p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">photo-album-design-skill · AGPL-3.0-only · 字体 SIL OFL-1.1 · Playwright Apache-2.0 · Chromium BSD-3-Clause<br>
+<a href="https://github.com/grovestarcore/photo-album-design-skill">GitHub</a> · <a href="https://github.com/grovestarcore/photo-album-design-skill/blob/master/THIRD_PARTY_NOTICES.md">第三方声明</a> · <a href="index.html">English</a></div></footer>
+</body>
+</html>
