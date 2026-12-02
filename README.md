@@ -160,7 +160,7 @@ CI：`.github/workflows/smoke.yml`
 - Playwright Chromium
 - smoke test
 
-依赖更新：`.github/dependabot.yml`（npm / pip / GitHub Actions，每周）。
+依赖更新：Dependabot 自动 PR 已关闭，安全审计仍由 CI 的 `npm audit` / `pip-audit` 执行。
 npm registry 固定为官方 `registry.npmjs.org`（`.npmrc`）。
 
 ## 第三方与许可
