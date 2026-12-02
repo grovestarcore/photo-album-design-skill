@@ -28,6 +28,11 @@
 
 08x08, 10x10, 12x12, 10x08, 11x08, 08x10, 08x11, 11x14, a4
 
+## Album types
+
+wedding, growth, graduation, anniversary, pet, portrait. Each genre has its
+own palette, type pairing and layout weights; see references/genre-packs.md.
+
 ## Quick facts
 
 - Runtime: Node 20+, Python 3.10+

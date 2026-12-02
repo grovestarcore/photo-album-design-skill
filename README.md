@@ -19,6 +19,23 @@
 - 300dpi PNG：`pages/` 单页 + `spreads/` 对开
 - 自动检查：校准、逐页溢出/出界、缺图、裁切保护、页数平衡、字体子集覆盖
 
+## 六种题材
+
+`album.json` 的 `genre` 决定题材权重；详细色板/字体/版式权重见
+[references/genre-packs.md](references/genre-packs.md)。
+
+| genre | 场景 | 字体方向 |
+| --- | --- | --- |
+| `wedding` | 婚礼、婚纱照 | Noto Serif SC + Cormorant Garamond + IBM Plex Sans SC |
+| `growth` | 成长记录、儿童 | LXGW WenKai GB + Lora + DM Sans |
+| `graduation` | 毕业、校园 | Chiron Hei HK + Montserrat + DM Sans |
+| `anniversary` | 结婚周年、家庭 | LXGW Zhuque Fangsong + EB Garamond + IBM Plex Sans SC |
+| `pet` | 宠物 | Noto Sans SC + Nunito + DM Sans |
+| `portrait` | 个人写真、人像 | Noto Serif SC + Playfair Display + IBM Plex Sans SC |
+
+`node src/fonts.mjs --suggest <genre>` 可以查看题材对应的字体建议；
+具体项目仍可在 `book.json` 用 `font_profile` 覆盖。
+
 ## 快速开始
 
 ### 1. 建项目并放入原片

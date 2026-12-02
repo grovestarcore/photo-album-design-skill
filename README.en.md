@@ -20,6 +20,23 @@ and 300dpi PNG, with automated layout and QA checks.
 - Automated review: calibration, text overflow, missing images, crop protection,
   page balance and font-subset coverage
 
+## Album types
+
+The genre field in album.json selects the style pack; full palettes, type
+scales and layout weights are in references/genre-packs.md.
+
+| genre | Use case | Type direction |
+| --- | --- | --- |
+| wedding | Weddings and engagement | Noto Serif SC + Cormorant Garamond + IBM Plex Sans SC |
+| growth | Family and childhood | LXGW WenKai GB + Lora + DM Sans |
+| graduation | Graduation and campus | Chiron Hei HK + Montserrat + DM Sans |
+| anniversary | Anniversary and family | LXGW Zhuque Fangsong + EB Garamond + IBM Plex Sans SC |
+| pet | Pets | Noto Sans SC + Nunito + DM Sans |
+| portrait | Portraits and personal work | Noto Serif SC + Playfair Display + IBM Plex Sans SC |
+
+node src/fonts.mjs --suggest <genre> prints the suggested combination. A
+project can override it with font_profile in book.json.
+
 ## Quick start
 
 ```bash
